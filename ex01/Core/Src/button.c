@@ -11,8 +11,6 @@
   */
 /* USER CODE END Header */
 #include "button.h"
-#include "stm32g4xx_hal.h"
-#include "stm32g4xx_hal_gpio.h"
 #include <stdint.h>
 #include <stdbool.h>
 

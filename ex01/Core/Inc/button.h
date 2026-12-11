@@ -19,7 +19,6 @@ extern "C" {
 
 
 /* Includes ------------------------------------------------------------------*/
-#include "stm32g4xx_hal.h"
 #include "gpio.h"
 
 #define DEBOUNCE_MS 50
